@@ -15,3 +15,5 @@
 - React Native/GraphQL
 - Node.js
 - Conhecimento em arquitetura de micro-services
+
+Se interessou? [Faça nosso desafio](https://github.com/belezanaweb/vagas/wiki/Challenge:-Frontend)
