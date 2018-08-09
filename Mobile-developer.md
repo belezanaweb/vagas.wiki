@@ -2,7 +2,7 @@
 
 - Experiência com iOS (Objective C/Swift) e Android (Java/Kotlin)
 - Consumo de APIs e arquitetura de micro-services (RESTFul)
-- Conhecimento do ciclo de vida de cada aplicativo
+- Conhecimento do ciclo de vida de cada plataforma
 - Grande atenção com usabilidade, animações e gerenciamento de memória
 - Git flow (versionamento, pull request, code review)
 
