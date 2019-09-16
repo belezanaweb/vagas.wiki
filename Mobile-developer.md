@@ -5,11 +5,9 @@
 - Conhecimento do ciclo de vida de cada plataforma
 - Grande atenção com usabilidade, animações e gerenciamento de memória
 - Git flow (versionamento, pull request, code review)
-
+- React Native / Redux (plus)
 
 ### Bonus:
-
-- React Native / Redux (plus)
 - Apps publicados
 - Fastlane (automação de publicações, etc)
 - CodePush
