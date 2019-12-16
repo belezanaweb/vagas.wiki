@@ -14,4 +14,4 @@
 - CodePush
 - Push notification
 
-Se interessou? Envie um e-mail para jobs@belezanaweb.com.br com o seu linkedin
+Se interessou? Faça o nosso desafio em https://github.com/belezanaweb/test-app 
