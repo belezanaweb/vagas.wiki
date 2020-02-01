@@ -1,15 +1,14 @@
 
 ### Requerimentos
 - HTML e CSS
-- JavaScript ES5/ES6
+- JavaScript
 - Pixel Perfect (zelo pela qualidade)
-- React/Redux
+- React
 
 
 ### Bonus:
 
 - Git flow
-- Testes Unitários
 - Arquitetura front end
 - Web Performance Optimization
 - React Native/GraphQL
